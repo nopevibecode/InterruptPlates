@@ -1,0 +1,10 @@
+## Interface: 11200
+## Title: InterruptPlates
+## Notes: Shows enemy interrupt cooldowns on nameplates (SuperWoW GUIDs, combat-log fallback).
+## Author: nopevibecode
+## Version: 0.4.2
+## OptionalDeps: BlizzNameplatesPlus
+## SavedVariables: InterruptPlatesDB, InterruptPlatesLog
+## SavedVariablesPerCharacter: InterruptPlatesChar
+InterruptPlates.lua
+InterruptPlates_Config.lua
